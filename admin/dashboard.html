@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../assets/images/logo.png">
+<meta name="theme-color" content="#0a2048">
+<title>Dashboard · Sihanada Youth Club Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<link rel="stylesheet" href="../assets/css/admin-extra.css">
+</head>
+<body>
+<div id="gate" class="gate"><div class="spinner" role="status" aria-label="Checking access"></div></div>
+<div class="shell" id="shell" hidden>
+  <header class="topbar">
+    <button class="icon-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <img class="tb-logo" src="../assets/images/logo.png" alt=""><strong class="topbar-title">Sihanada Admin</strong>
+    <span class="grow"></span>
+    <a class="btn ghost small" href="../index.html" target="_blank" rel="noopener">View site</a>
+    <span class="who" id="who"></span>
+    <button class="btn ghost small" id="signout">Sign out</button>
+  </header>
+  <aside class="sidebar" id="sidebar" aria-label="Admin sections">
+    <nav>
+      <a href="#/overview" data-r="overview">Overview</a>
+      <a href="#/events" data-r="events">Events</a>
+      <a href="#/members" data-r="members">Membership</a>
+      <a href="#/support" data-r="support">Support &amp; payments</a>
+      <a href="#/news" data-r="news">News &amp; articles</a>
+      <a href="#/projects" data-r="projects">Projects</a>
+      <a href="#/gallery" data-r="gallery">Gallery</a>
+      <a href="#/announce" data-r="announce">Announcements</a>
+      <a href="#/pages" data-r="pages">Pages</a>
+      <a href="#/menu" data-r="menu">Navigation menu</a>
+      <a href="#/banners" data-r="banners">Banners</a>
+      <a href="#/settings" data-r="settings">Site settings</a>
+      <a href="#/archive" data-r="archive">Archive &amp; reports</a>
+      <a href="#/usage" data-r="usage">Storage &amp; cleanup</a>
+      <a href="#/admins" data-r="admins">Administrators</a>
+      <a href="#/audit" data-r="audit">Audit log</a>
+    </nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="view" tabindex="-1"></main>
+</div>
+<script type="module" src="../assets/js/admin/dashboard.js"></script>
+</body>
+</html>

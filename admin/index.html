@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../assets/images/logo.png">
+<meta name="theme-color" content="#0a2048">
+<title>Admin sign in · Sihanada Youth Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="login-body">
+<main class="login-wrap">
+  <section class="login-brand" aria-hidden="true">
+    <img src="../assets/images/logo.png" alt="" width="104" height="104">
+    <h1>Sihanada Youth Club</h1>
+    <p>Club administration</p>
+  </section>
+
+  <section class="card login-card" id="card">
+    <h2 id="title">Admin sign in</h2>
+    <div id="msg" class="notice" role="alert" hidden></div>
+    <form id="form" novalidate>
+      <label>Email<input id="email" type="email" autocomplete="username" required></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" minlength="8" required></label>
+      <label id="confirm-row" hidden>Confirm password<input id="confirm" type="password" autocomplete="new-password"></label>
+      <div class="row between" id="remember-row">
+        <label class="check"><input id="remember" type="checkbox" checked> Keep me signed in</label>
+        <button type="button" id="forgot" class="link">Forgot password?</button>
+      </div>
+      <button class="btn primary block" id="submit" type="submit">Sign in</button>
+    </form>
+    <div class="divider"><span>or</span></div>
+    <button class="btn ghost block" id="google" type="button">Continue with Google</button>
+    <button class="link center" id="toggle" type="button"></button>
+  </section>
+
+  <section class="card login-card" id="setup" hidden>
+    <h2>Firebase is not configured yet</h2>
+    <p>Open <code>assets/js/firebase-config.js</code> and paste your Firebase web app settings. Steps are in <code>README.md</code>.</p>
+  </section>
+</main>
+<script>
+/* If the page script fails to load, show why instead of silently reloading the page. */
+document.getElementById("form").addEventListener("submit", function (e) { e.preventDefault(); });
+setTimeout(function () {
+  if (!window.__loginReady) {
+    var m = document.getElementById("msg");
+    m.textContent = "The page script did not load, so sign in cannot work yet. Press F12 and open the Console tab to see the red error. Most often: assets/js/firebase-config.js is not in the right format, or the page was opened as a file instead of from the website link.";
+    m.className = "notice error"; m.hidden = false;
+  }
+}, 2500);
+</script>
+<script type="module" src="../assets/js/admin/login.js"></script>
+</body>
+</html>
