@@ -22,7 +22,7 @@
       "display:flex;" +
       "justify-content:flex-end;" +
       "align-items:center;" +
-      "padding:10px 20px;" +
+      "padding:10px 10px;" +
       "box-sizing:border-box;" +
       "font-family:Arial,sans-serif;" +
       "font-size:12px;" +
@@ -41,7 +41,7 @@
     link.textContent = "Kavishka";
 
     link.style.cssText =
-      "color:#3b82f6;" +
+      "color:#EB320E;" +
       "text-decoration:none;" +
       "font-weight:600;" +
       "cursor:pointer;";
